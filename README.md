@@ -36,3 +36,17 @@ cd hh-ru-parser
 
 # Install dependencies
 pip install -r requirements.txt
+🚀 Usage
+Basic Command
+bash
+python parser.py "JavaScript developer"
+Advanced Options
+bash
+# Limit pages
+python parser.py "Python" --pages 20
+
+# Headless mode
+python parser.py "Java" --headless
+
+# Custom profession + headless
+python parser.py "Data Scientist" --pages 50 --headless
